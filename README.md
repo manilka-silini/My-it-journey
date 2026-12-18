@@ -1,25 +1,25 @@
-# 🚀 My IT & Cyber Security Learning Journey
+# 🚀 My IT, Hardware & Networking Journey
 
-Welcome to my GitHub profile!  
-I am currently pursuing my **HND in Networking & Cyber Security at WinSYS City Campus** and building my skills to become a professional in the IT industry.
+Welcome to my IT & Cyber Security learning journey repository!  
+I am currently pursuing my **HND in Network & Cyber Security at WinSYS City Campus** (QUALIFI Level 5 Diploma) and documenting my hands-on labs, coursework, and technical progress.
 
-This profile is dedicated to documenting my practical labs, research, and advanced technical progress.
+## 💻 Hardware & System Fundamentals
+- **Hardware Diagnostics & Troubleshooting** – Identifying and resolving desktop/laptop hardware faults and boot issues.
+- **Boot & File Systems** – UEFI POST process, GPT partitioning, and FAT32 vs. NTFS architecture.
+- **Virtualization Labs** – Building and managing isolated test environments using **VMware Workstation** and **VirtualBox**.
 
----
+## 🌐 Networking & Protocols
+- **Core Networking (Physical IT Networking)** – LAN/WAN concepts, TCP/IP, IP addressing, subnetting, DHCP, DNS, and routing & switching fundamentals.
+- **Practical Lab Topologies** – Configuring NAT, Host-Only, and virtual network adapters for multi-VM lab setups.
 
-🎓 ## Currently Learning
-* **Advanced Networking** – Routing, Switching, and Infrastructure Design.
-* **Cyber Security & Ethical Hacking** – Threat Analysis and System Defense.
-* **Linux & Windows Server Administration** – Enterprise Server Management.
+## 🖥️ Systems Administration & Security
+- **Windows Server** – Setting up Windows Server 2022, Active Directory Domain Services (AD DS), Domain Controllers, user accounts, and PowerShell basics.
+- **Linux Administration** – Installing and working with **Ubuntu Budgie 24.04** and **Kali Linux**, mastering CLI navigation, file management, and Bash scripting basics.
+- **Cryptography & Security** – Studying foundational cryptographic principles and security best practices.
 
----
+## ✍️ Technical Documentation & Writing
+- I publish step-by-step IT breakdowns and lab notes on **[DEV.to](https://dev.to/zilini)** and organize my lab progress here on GitHub.
 
-🛠️ ## Future Projects (Innovative & Unique)
-* **IoT Honeypot Simulation** – Creating a deceptive network trap to capture and analyze real-time IoT exploits.
-* **Zero-Trust Network Architecture** – Designing a strict identity-verified network simulation for remote office environments.
-* **Automated Ransomware Defense Trigger** – Writing automated scripts to detect rapid file encryption and isolate network endpoints.
-
----
-
-📫 ## Connect With Me
-* **Email:** manilka.silini.it@gmail.com
+## 🛠️ Current Focus & Goals
+- Deepening hands-on Linux and Windows Server administration skills.
+- Exploring Delay-Tolerant Networking (DTN) / Store-and-Forward simulations and network security labs.

@@ -15,6 +15,7 @@ I am currently pursuing my **HND in Network & Cyber Security at WinSYS City Camp
 ## 🖥️ Systems Administration & Security
 - **Windows Server** – Setting up Windows Server 2022, Active Directory Domain Services (AD DS), Domain Controllers, user accounts, and PowerShell basics.
 - **Linux Administration** – Installing and working with **Ubuntu Budgie 24.04** and **Kali Linux**, mastering CLI navigation, file management, and Bash scripting basics.
+- **Linux Security Notes** – [UID/GID Ranges, Sudo Privileges & DevSecOps Notes](notes/linux-uid-gid-security.md)
 - **Cryptography & Security** – Studying foundational cryptographic principles and security best practices.
 
 ## ✍️ Technical Documentation & Writing

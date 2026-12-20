@@ -1,5 +1,8 @@
 # Linux UID & GID Ranges: Security & DevSecOps Notes
 
+> **Why I noted this:**  
+> While setting up my Linux lab, I got curious about what is actually happening under the hood—what these `UID`/`GID` numbers mean, how the system uses them to enforce ownership, and what security mistakes I can prevent or fix myself. Documenting this is my first step toward understanding Linux permissions from first principles before moving into container security and DevSecOps.
+
 A practical reference on how Debian/Kali Linux assigns User IDs (UIDs) and Group IDs (GIDs), privilege separation (`root`, `sudo`, and standard non-sudo accounts), real-world DevSecOps risks, and quick audit commands.
 
 ---
